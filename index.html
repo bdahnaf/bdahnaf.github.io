@@ -3,75 +3,139 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Ahnaf Shahriar</title>
+  <title>Ahnaf Shahriar — Software Engineering &amp; AI Research</title>
+  <meta name="description" content="Ahnaf Shahriar — Software Engineer &amp; CS Researcher focusing on Software Engineering + AI, on-premise LLM/SLM agents for log analysis, automated program repair, and AIOps.">
+  <meta property="og:title" content="Ahnaf Shahriar — CS Research (SE + AI)">
+  <meta property="og:description" content="On-premise LLM/SLM agents for automated log analysis, program repair, and AIOps. Prospective CS PhD applicant (Fall 2028).">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://bdahnaf.github.io/">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <main class="container">
     <header>
       <h1>Ahnaf Shahriar</h1>
-      <p class="subtitle">Software Engineer &amp; Aspiring CS Researcher · Dhaka, Bangladesh</p>
-      <nav class="links">
+      <p class="subtitle">Software Engineer &amp; CS Researcher (SE + AI) &middot; Dhaka, Bangladesh</p>
+      <nav class="links" aria-label="Profile links">
         <a href="mailto:bdahnaf@gmail.com">Email</a>
+        <a href="cv/Ahnaf_Shahriar_CV.pdf" target="_blank" rel="noopener" class="primary-link">CV (PDF)</a>
         <a href="https://github.com/bdahnaf" target="_blank" rel="noopener">GitHub</a>
         <a href="https://www.linkedin.com/in/bdahnaf/" target="_blank" rel="noopener">LinkedIn</a>
-        <a href="https://medium.com/@ahnaf.sakib" target="_blank" rel="noopener">Writing</a>
       </nav>
     </header>
 
     <section id="about">
       <h2>About</h2>
       <p>
-        I am a software engineer with 9+ years of experience designing and leading national-scale
-        public-sector software systems at Development Design Consultants Ltd. (DDC), funded by the
-        Government of Bangladesh, World Bank, and Asian Development Bank. I hold a 4-year B.Sc. (Hons)
-        in Information Technology from the Institute of Information Technology, Jahangirnagar University.
+        I am a software engineer and independent computer science researcher with 9+ years of experience
+        architecting and leading national-scale public-sector software systems at Development Design
+        Consultants Ltd. (DDC), funded by the Government of Bangladesh, World Bank, and Asian Development Bank.
+        I hold a 4-year B.Sc. (Hons) in Information Technology from the Institute of Information Technology,
+        Jahangirnagar University.
       </p>
       <p>
-        I am preparing to pursue a PhD in Computer Science (target: Fall 2028) focused on
-        <strong>Software Engineering and AI</strong>—specifically applying LLM agents and automated
-        reasoning to log analysis, software maintenance, and reliability of large-scale systems.
+        I am preparing to pursue a PhD in Computer Science (target: <strong>Fall 2028</strong>) focused on
+        <strong>Software Engineering and Artificial Intelligence</strong>&mdash;specifically on-premise LLM/SLM
+        agents for automated log analysis, test-verified program repair, energy/latency-efficient code
+        intelligence, and reliability of large-scale systems.
       </p>
     </section>
 
     <section id="research">
       <h2>Research Interests</h2>
-      <ul>
-        <li>LLM Agents for Software Engineering (SE4AI / AI4SE)</li>
-        <li>Automated Log Analysis, Fault Localization, and AIOps</li>
+      <ul class="compact-list">
+        <li>On-Premise LLM &amp; SLM Agents for Software Engineering (SE4AI / AI4SE)</li>
+        <li>Automated Log Analysis, Fault Localization &amp; Test-Verified Program Repair</li>
+        <li>Energy- and Latency-Efficient Code Intelligence &amp; Edge AIOps</li>
         <li>Reliability and Maintenance of Large-Scale Enterprise Systems</li>
       </ul>
     </section>
 
     <section id="publications">
-      <h2>Publications &amp; Preprints</h2>
-      <p class="muted">Active research in progress. Preprints and code releases will appear here.</p>
+      <h2>Research &amp; Working Papers</h2>
+      <article class="research-card">
+        <div class="row">
+          <h3 class="item-title">ALog: On-Premise Small Language Model Agents for Test-Verified Log-to-Patch Remediation</h3>
+          <span class="date">Nov 2026 &ndash; Present</span>
+        </div>
+        <div class="meta-line">
+          <span class="badge">Manuscript in preparation</span>
+          <span class="tag">AIOps</span>
+          <span class="tag">Program Repair</span>
+          <span class="tag">Edge SLMs</span>
+          <span class="tag">AST Patching</span>
+        </div>
+        <p class="card-desc">
+          Built a multi-language (Python, JavaScript, C#/.NET) agentic log-to-patch pipeline evaluating full-file,
+          XML line-edit, and <code>tree-sitter</code> AST-symbol edit interfaces under automated test-oracle
+          verification and hardware GPU energy telemetry (<code>pynvml</code>). Across <strong>409 benchmark runs</strong>
+          on consumer edge hardware (GTX 1650, 4&nbsp;GB VRAM) spanning 15 controlled bugs and <strong>9 real open-source
+          commits</strong> (<code>pypa/packaging</code>, <code>pallets/click</code>), the study quantifies the
+          synthetic-to-OSS resolution cliff (27.0% &rarr; 0.0% at 3.0&times; latency and 3.1&times; GPU energy),
+          demonstrates a 2.5&times; pass-rate advantage for multi-agent LLM frontends over regex localization,
+          and reveals that naive 3B&rarr;7B escalation increases GPU energy by +59.6% over direct 7B execution.
+        </p>
+      </article>
     </section>
 
     <section id="experience">
       <h2>Selected Engineering Experience</h2>
-      <ul>
-        <li>
-          <strong>Senior / Lead Full-Stack Software Developer</strong>, Development Design Consultants Ltd. (2017–Present)<br>
-          Led development of large-scale systems for the Ministry of Education (DSHE, SESIP, CEDP) and
-          Ministry of Commerce (RJSC), including nationwide scholarship, training, and procurement platforms
-          synchronizing millions of records.
-        </li>
-      </ul>
+      <div class="entry">
+        <div class="row">
+          <strong class="item-title">Senior / Lead Full-Stack Software Developer</strong>
+          <span class="date">Sep 2017 &ndash; Present</span>
+        </div>
+        <p class="org">Development Design Consultants Ltd. (DDC) &middot; Dhaka, Bangladesh</p>
+        <ul>
+          <li>
+            <strong>National-Scale Data Synchronization &amp; Integrations:</strong> Engineered synchronization
+            pipelines transferring millions of teacher records across Ministry of Education platforms
+            (SESIP / DSHE, ADB-funded) and integrated Single Sign-On (SSO), National ID, payment, and SMS gateways.
+          </li>
+          <li>
+            <strong>Observability &amp; Real-Time Telemetry:</strong> Built monitoring, uptime analytics, and
+            domain-user telemetry pipelines (Laravel Pulse, Laravel Reverb, PowerShell scripts, and spatial dashboards)
+            for nationwide Internet Learning Centers and DSHE scholarship systems (GoB / ADB-funded).
+          </li>
+          <li>
+            <strong>Public-Sector Enterprise Systems:</strong> Architected and maintained procurement, fund
+            management, inventory, and monitoring platforms for the Ministry of Education (CEDP, World Bank-funded)
+            and Ministry of Commerce (RJSC, GoB-funded) using ASP.NET Core, Laravel, CakePHP, SQL Server, and MySQL.
+          </li>
+          <li>
+            <strong>Technical Leadership:</strong> Led a 3-engineer team, mentored junior developers, managed Git
+            workflows, and collaborated with government and multilateral agency stakeholders.
+          </li>
+        </ul>
+      </div>
     </section>
 
     <section id="education">
       <h2>Education</h2>
-      <ul>
-        <li>
-          <strong>B.Sc. (Hons) in Information Technology</strong> (4-year degree, 158 credits)<br>
-          Institute of Information Technology, Jahangirnagar University, Bangladesh (2013–2016)
-        </li>
-      </ul>
+      <div class="entry">
+        <div class="row">
+          <strong class="item-title">B.Sc. (Hons) in Information Technology</strong>
+          <span class="date">2013 &ndash; 2016</span>
+        </div>
+        <p class="org">Institute of Information Technology (IIT), Jahangirnagar University, Bangladesh</p>
+        <p class="detail">4-year honours degree (158 credits) &middot; Medium of Instruction: English</p>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Technical Stack &amp; Memberships</h2>
+      <dl class="meta-grid">
+        <dt>Research &amp; AI/SE</dt>
+        <dd>Python, tree-sitter, Ollama (local LLM/SLM inference), pynvml (GPU telemetry), pytest, SQLite, LaTeX</dd>
+        <dt>Systems &amp; Tooling</dt>
+        <dd>C#, ASP.NET Core, C++, JavaScript, PHP (Laravel, CakePHP), MS SQL Server, MySQL, Docker, Azure, Linux, Git</dd>
+        <dt>Memberships</dt>
+        <dd>IEEE Member (#93847762) &middot; Bangladesh Computer Society (Lifetime Member)</dd>
+      </dl>
     </section>
 
     <footer>
-      <p>Last updated: November 2026</p>
+      <p>Last updated: December 2026 &middot; <a href="cv/Ahnaf_Shahriar_CV.pdf" target="_blank" rel="noopener">Download Academic CV (PDF)</a></p>
     </footer>
   </main>
 </body>
